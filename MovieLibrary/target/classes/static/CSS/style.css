@@ -1,0 +1,159 @@
+/* --- Color Palette ---
+   Primary/Action (Maroon/Dark Red): #800000 
+   Secondary/Accent (Brown/Tan): #A0522D 
+   Background: #FAF0E6 (Linen/Pale Tan)
+   Text: #333 (Dark Gray)
+*/
+
+/* --- Global Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Light background color (Linen/Pale Tan) */
+    background-color: #FAF0E6; 
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Curved Edges */
+    border-radius: 12px; 
+}
+
+h1 {
+    /* Maroon heading color */
+    color: #800000; 
+    border-bottom: 2px solid #A0522D; /* Brown accent line */
+    padding-bottom: 15px;
+    margin-top: 0;
+}
+
+/* --- Navigation & Buttons --- */
+a {
+    color: #800000; /* Maroon link color */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.button-primary, button[type="submit"] {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #A0522D; /* Brown primary color for actions */
+    color: white;
+    text-align: center;
+    border: none;
+    /* Curved Edges */
+    border-radius: 8px; 
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.button-primary:hover, button[type="submit"]:hover {
+    background-color: #800000; /* Darker Maroon on hover */
+    text-decoration: none;
+}
+
+.back-link a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 5px 0;
+    color: #666;
+}
+
+/* --- Table Styles (For list.html) --- */
+table {
+    width: 100%;
+    margin: 25px 0;
+    border-collapse: collapse;
+    font-size: 0.9em;
+    /* Subtle curved edges for the whole table */
+    border-radius: 8px; 
+    overflow: hidden; /* Ensures content respects the border-radius */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    background-color: #800000; /* Maroon header background */
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #fffaf0; /* Very light tan on hover */
+}
+
+/* --- Action Links in Table --- */
+.action-link {
+    padding: 3px 8px;
+    /* Curved Edges */
+    border-radius: 5px; 
+    margin: 0 5px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+.action-link.edit {
+    background-color: #D2B48C; /* Tan/Brown edit color */
+    color: #333;
+}
+
+.action-link.delete {
+    background-color: #800000; /* Maroon delete color */
+    color: white;
+}
+
+/* --- Form Styles (For add_edit.html) --- */
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    /* Curved Edges */
+    border-radius: 5px; 
+    box-sizing: border-box; 
+    font-size: 1em;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+    border-color: #A0522D; /* Brown focus border */
+    box-shadow: 0 0 5px rgba(160, 82, 45, 0.3);
+    outline: none;
+}
+
+.empty-message {
+    padding: 20px;
+    background-color: #FFF8DC; /* Cornsilk background */
+    color: #A0522D; /* Brown text color */
+    border: 1px solid #D2B48C;
+    border-radius: 8px; /* Curved Edges */
+    text-align: center;
+    font-weight: bold;
+}

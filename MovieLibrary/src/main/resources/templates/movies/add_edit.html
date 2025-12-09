@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${movie.id} ? 'Edit Movie' : 'Add New Movie'">Add/Edit Movie</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"> 
+</head>
+<body>
+    <div class="container">
+        <h1 th:text="${movie.id} ? '🎬 Edit Movie Details' : '✨ Add New Movie'">Add/Edit Movie</h1>
+        
+        <form action="#" th:action="@{/movies}" th:object="${movie}" method="post">
+            
+            <input type="hidden" th:field="*{id}" />
+
+            <div>
+                <label for="title">Title:</label>
+                <input type="text" id="title" th:field="*{title}" placeholder="e.g., The Matrix" required>
+            </div>
+            
+            <div>
+                <label for="genre">Genre:</label>
+                <input type="text" id="genre" th:field="*{genre}" placeholder="e.g., Sci-Fi" required>
+            </div>
+            
+            <div>
+                <label for="releaseYear">Release Year:</label>
+                <input type="number" id="releaseYear" th:field="*{releaseYear}" placeholder="e.g., 1999" required>
+            </div>
+            
+            <button type="submit" th:text="${movie.id} ? 'Save Changes' : 'Add Movie'">Submit</button>
+        </form>
+        
+        <p class="back-link">
+            <a th:href="@{/movies}">← Back to Movie List</a>
+        </p>
+    </div>
+</body>
+</html>

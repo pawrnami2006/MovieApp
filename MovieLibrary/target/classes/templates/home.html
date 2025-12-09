@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Curated Movie Library</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"> 
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 The Golden Reel: Your Curated Movie Archive</h1>
+        
+        <p>Welcome to the **Movie Library**, a full-stack showcase built with **Spring Boot MVC**, **Spring Data JPA**, and **Thymeleaf**. Manage your film collection with elegance and ease.</p>
+        
+        <hr>
+
+        <h2>Start Your Collection</h2>
+        
+        <p>
+            <a th:href="@{/movies}" class="button-primary">Browse & Manage Movies →</a>
+        </p>
+        
+        <p class="back-link">
+            For developers: Access the raw data directly via our **REST API** at 
+            <a th:href="@{/api/movies}"><code>/api/movies</code></a>.
+        </p>
+    </div>
+</body>
+</html>

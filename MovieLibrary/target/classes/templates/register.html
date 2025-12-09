@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <style>
+        /* Small style for centering the registration form */
+        .container { max-width: 500px; }
+        .register-message { padding: 10px; margin-bottom: 20px; border-radius: 5px; background-color: #e6f7ff; border: 1px solid #91d5ff; color: #106f8c; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔑 New User Registration</h1>
+        
+        <p class="register-message">Create your account to browse and add movies!</p>
+
+        <form action="#" th:action="@{/register}" th:object="${user}" method="post">
+            
+            <div>
+                <label for="username">Choose Username</label>
+                <input type="text" id="username" th:field="*{username}" required>
+            </div>
+            
+            <div>
+                <label for="password">Choose Password</label>
+                <input type="password" id="password" th:field="*{password}" required>
+            </div>
+            
+            <button type="submit" class="button-primary">Register Account</button>
+        </form>
+        
+        <p class="back-link">
+            <a th:href="@{/login}">Already registered? Log in here.</a>
+        </p>
+    </div>
+</body>
+</html>
